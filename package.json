@@ -1,0 +1,5 @@
+{
+  "name": "quickley-league",
+  "private": true,
+  "scripts": { "test": "node --test" }
+}
