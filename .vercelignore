@@ -1,3 +1,8 @@
-.git
-node_modules
-.vercel
+/*
+!index.html
+!vercel.json
+!data
+data/*
+!data/league.json
+!data/highlights.json
+!data/power.json
